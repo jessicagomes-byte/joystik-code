@@ -29,7 +29,7 @@ uint16_t adc_read(uint8_t adc_channel)
 
     while (ADCSRA & (1 << ADSC));
 
-    return ADC;
+    return ADC; 
 }
 
 //------------------------------------
